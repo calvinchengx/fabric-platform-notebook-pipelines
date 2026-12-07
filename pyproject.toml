@@ -28,7 +28,7 @@ dependencies = [
     "deltalake>=0.23,<2",
     # The THIN Spark Connect client — about a megabyte, and no JVM. The full
     # pyspark distribution is not needed to drive a Connect server.
-    "pyspark-client==4.2.0",
+    "pyspark-client==4.3.0",
 ]
 
 [dependency-groups]
@@ -89,7 +89,7 @@ select = [
 [tool.ty.rules]
 # The generators arrive from a wheel installed outside the lock, so ty cannot
 # see them when it runs on a clean checkout. Their absence is not a type error.
-unresolved-import = "ignore"
+import-not-found = "ignore"
 
 [[tool.ty.overrides]]
 # The notebook's `spark` and `notebook_exit` come from the HOST, not from an
