@@ -89,7 +89,7 @@ select = [
 [tool.ty.rules]
 # The generators arrive from a wheel installed outside the lock, so ty cannot
 # see them when it runs on a clean checkout. Their absence is not a type error.
-unresolved-import = "ignore"
+import-not-found = "ignore"
 
 [[tool.ty.overrides]]
 # The notebook's `spark` and `notebook_exit` come from the HOST, not from an
